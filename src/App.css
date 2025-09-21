@@ -1,0 +1,125 @@
+*
+{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Courier New', Courier, monospace;
+  overflow: hidden !important;
+}
+
+.home-container
+{
+  width: 100%;
+  min-height: 100vh;
+  background-image: url(/Users/sukrtaga/Documents/MERN/react/weatherapp/suncloud.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+}
+
+.main-container
+{
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.card
+{
+  width: 400px;
+  height: 300px;
+  padding: 2em;
+  border-radius: 10px;
+  background-color: rgba(0, 0, 0, 0.272);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 0.4px solid rgba(255, 255, 255, 0.32);
+}
+
+h1
+{
+  font-size: 2rem;
+  font-weight: 900;
+  color: black;
+}
+
+h6
+{
+  color: black;
+  font-size: 1rem;
+}
+
+@media screen and(max-width: 960px)
+{
+  .main-container
+  {
+    display: flex;
+    width: 90%;
+    min-height: 100vh;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+  }
+
+}
+
+
+
+
+
+.searchbar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-left: 10px;
+}
+
+
+.searchbar input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 16px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.searchbar input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.searchbar input:focus {
+  border-color: #0077ff;
+  background: rgba(255, 255, 255, 0.3);
+  box-shadow: 0 0 5px rgba(0, 119, 255, 0.5);
+}
+
+
+.searchbar button {
+  padding: 10px 16px;
+  background: #0077ff;
+  color: black;
+  font-size: 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.searchbar button:hover {
+  background: #005fcc;
+  transform: translateY(-2px);
+}
+
+.searchbar button:active {
+  transform: scale(0.95);
+}
